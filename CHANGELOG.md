@@ -4,6 +4,14 @@ All notable changes to the **esi Helper for TestPit** extension will be document
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.4.7]
+
+Security refresh — no change in what the extension does.
+
+### Security
+- **`fast-xml-parser` 5.11.2 → 5.12.1**, the one runtime dependency (it reads the TestPit XML configs): fixes two slow-parsing denial-of-service advisories (GHSA-474x-hrwr-fgx4, GHSA-7cfw-w2rf-f3jc) that a crafted XML file could trigger.
+- Development-only advisories cleared (`npm audit` reports none): cross-spawn 7.1.2 (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f), glob 14.0.9 (GHSA-qxr8-q827-836c, GHSA-c6wh-w8c3-cv3g), minimatch 11.0.12 (GHSA-cf2h-pxjq-68xw, GHSA-c859-jr93-m5j4, GHSA-hqmv-qgp3-jx75), semver 7.8.6 (GHSA-rfgr-cjwv-66j6). None of these packages ship in the `.vsix`.
+
 ## [0.4.6]
 
 Dependency refresh — no change in what the extension does.
